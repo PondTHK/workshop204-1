@@ -1,4 +1,4 @@
-# LicenMerch - Licensed Merchandise E-Commerce Platform
+# AllThingMerch - Licensed Merchandise E-Commerce Platform
 
 **System Analysis and Design Specification (SADS)**  
 **เอกสารวิเคราะห์และออกแบบระบบ**
@@ -498,7 +498,7 @@ graph LR
 | 67160449 | นายณฐมน โชติกุล | ผู้พัฒนา Frontend/Backend | 
 | 67132694 | นายนิรินทร์ เทพวิสุทธิพันธุ์ | ผู้พัฒนา Frontend/Backend | 
 | 67167855 | นายกฤตณัฐ อิ้วสมจิตร | ผู้ออกแบบฐานข้อมูลและระบบลิขสิทธิ์ |
-| 67167855 | นางสาว กนกร ทะทอง | ผู้จัดทำเอกสารและทดสอบระบบ |
+| 67185699 | นางสาว กนกร ทะทอง | ผู้จัดทำเอกสารและทดสอบระบบ |
 
 ---
 
